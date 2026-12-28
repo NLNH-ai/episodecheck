@@ -1,0 +1,1 @@
+import{t as e}from"./shell.CQ50H2pi.js";e();
